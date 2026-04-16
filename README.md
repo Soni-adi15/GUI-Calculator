@@ -57,7 +57,9 @@ python Calculator_gui.py
 
 ## 📸 Preview
 
+<p align = "center">
 <img src = "screenshots\Interface.png" width = 80%>
+</p>
 
 ---
 
